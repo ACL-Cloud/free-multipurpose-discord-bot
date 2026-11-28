@@ -1,16 +1,16 @@
-<p align="center"><a href="https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=free-multipurpose-discord-bot"><img src="https://raw.githubusercontent.com/ACL-Cloud/.github/main/profile/assets/aclclouds-logo.png" alt="ACLClouds" width="96" height="96"></a></p>
+<p align="center"><a href="https://aclclouds.com/en/bots"><img src="https://raw.githubusercontent.com/ACL-Cloud/.github/main/profile/assets/aclclouds-logo.png" alt="ACLClouds" width="96" height="96"></a></p>
 
 [Français](https://github.com/ACL-Cloud/bot-discord-francais-gratuit) · **English** · [Español](https://github.com/ACL-Cloud/bot-de-discord-espanol-gratis) · [Deutsch](https://github.com/ACL-Cloud/discord-bot-deutsch-kostenlos) · [Português](https://github.com/ACL-Cloud/bot-discord-portugues-gratis)
 
 # ACLClouds Bot: free open-source multipurpose Discord bot
 
-ACLClouds Bot is a free, open-source (MIT) multipurpose Discord bot built with discord.js v14 for Node.js 20+. One bot covers server protection (antiraid, antinuke with restoration of deleted channels and roles, automod with 11 filters, captcha verification), moderation with cases, logs, tickets with transcripts, role menus, server backups, music (24 web radios, audio links and files), levels, economy, giveaways, games and a built-in web dashboard, in English and 4 other languages. It runs in about 100 MB of RAM and can be hosted for free on [ACLClouds Discord bot hosting](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=free-multipurpose-discord-bot) (315 MB RAM, renewed for free every 4 days).
+ACLClouds Bot is a free, open-source (MIT) multipurpose Discord bot built with discord.js v14 for Node.js 20+. One bot covers server protection (antiraid, antinuke with restoration of deleted channels and roles, automod with 11 filters, captcha verification), moderation with cases, logs, tickets with transcripts, role menus, server backups, music (24 web radios, audio links and files), levels, economy, giveaways, games and a built-in web dashboard, in English and 4 other languages. It runs in about 100 MB of RAM and can be hosted for free on [ACLClouds Discord bot hosting](https://aclclouds.com/en/bots) (315 MB RAM, renewed for free every 4 days).
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20-339933.svg)](https://nodejs.org/)
 [![discord.js v14](https://img.shields.io/badge/discord.js-v14-5865F2.svg)](https://discord.js.org/)
 
-**Hosting:** free hosting on ACLClouds, https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=free-multipurpose-discord-bot ([step-by-step guide](#host-it-for-free-on-aclclouds)).
+**Hosting:** free hosting on ACLClouds, https://aclclouds.com/en/bots ([step-by-step guide](#host-it-for-free-on-aclclouds)).
 
 ## Highlights
 
